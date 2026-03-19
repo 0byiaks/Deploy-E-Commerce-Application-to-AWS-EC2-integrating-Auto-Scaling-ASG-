@@ -1,0 +1,12 @@
+# Terraform
+**/.terraform/
+*.tfplan
+tfplan
+*.tfstate
+*.tfstate.*
+
+# Large app artifact (GitHub max ~100MB per file; use S3 or Git LFS if you need it in repo)
+app/nest.zip
+
+# OS / editor
+.DS_Store
